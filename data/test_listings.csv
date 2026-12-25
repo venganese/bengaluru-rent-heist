@@ -1,0 +1,11 @@
+test_id,locality,bhk,area_sqft,rent,furnishing,floor,distance_to_metro_m,facing,pets_allowed,tenant_preference,food_preference,listed_on,description
+T01,Koramangala,2,1100,77500,Semi-furnished,2 of 6,350,South,No,Anyone,No restrictions,2027-01-10,"Corner 2BHK in Koramangala, Cauvery water, modular kitchen, quiet street, 24x7 lift and power backup!"
+T02,Whitefield,3,1600,49000,Unfurnished,4 of 4,2200,West,No,Bachelors allowed,No restrictions,2027-02-03,"Newly painted 3BHK in Whitefield, no elevator, gated society. Immediate possession."
+T03,HSR Layout,1,600,23500,Fully furnished,1 of 5,1800,West,No,Anyone,Veg only,2027-06-14,"Premium 1BHK in HSR Layout, with lift, park nearby, good water supply. Immediate possession."
+T04,Electronic City,2,1050,43500,Fully furnished,0 of 8,400,North,No,Anyone,No restrictions,2027-03-21,"Cozy 2BHK in Electronic City, near tech parks. Contact for details."
+T05,Indiranagar,3,1500,81000,Semi-furnished,3 of 10,900,North,Yes,Family only,No restrictions,2027-07-02,"Corner 3BHK in Indiranagar, park nearby, close to hospital, good water supply, with lift. Contact for details."
+T06,Marathahalli,2,1200,37000,Unfurnished,5 of 5,3000,West,No,Family only,Veg only,2027-01-25,"Bright and airy 2BHK in Marathahalli, quiet street, walk-up building, no lift, close to hospital, Cauvery water."
+T07,Jayanagar,4,2400,107000,Fully furnished,6 of 12,450,West,No,Anyone,No restrictions,2027-05-09,"Premium 4BHK in Jayanagar, gated society, lift + covered parking, park nearby!"
+T08,Yelahanka,1,550,14500,Unfurnished,1 of 3,2600,North,No,Bachelors allowed,No restrictions,2027-02-17,"Peaceful 1BHK in Yelahanka, quiet street, two-wheeler parking, no elevator."
+T09,Bellandur,2,1150,46500,Semi-furnished,3 of 3,480,South,Yes,Anyone,No restrictions,2027-04-04,"Premium 2BHK in Bellandur, borewell + Cauvery, no lift, close to hospital. Immediate possession."
+T10,BTM Layout,3,1450,44000,Semi-furnished,2 of 4,1400,East,Yes,Anyone,Veg only,2027-06-28,"Vastu compliant 3BHK in BTM Layout, no elevator, park nearby, near schools, near tech parks. Immediate possession."

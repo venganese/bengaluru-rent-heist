@@ -1,0 +1,11 @@
+test_id,asking_rent,fair_rent,difference_pct,verdict
+T01,77500,65789,17.8,Ripoff
+T02,49000,48840,0.3,Fair
+T03,23500,29655,-20.8,Steal
+T04,43500,36400,19.5,Ripoff
+T05,81000,82837,-2.2,Fair
+T06,37000,30279,22.2,Ripoff
+T07,107000,137217,-22.0,Steal
+T08,14500,14050,3.2,Fair
+T09,46500,46565,-0.1,Fair
+T10,44000,53655,-18.0,Steal
